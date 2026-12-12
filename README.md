@@ -302,6 +302,7 @@ This repository serves as:
 | [3718-smallest-missing-multiple-of-k](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/3739-count-subarrays-with-majority-element-ii/) | Hard |
@@ -346,6 +347,7 @@ This repository serves as:
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Segment Tree
@@ -522,6 +524,7 @@ This repository serves as:
 | [3658-gcd-of-odd-and-even-sums](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/3700-number-of-zigzag-arrays-ii/) | Hard |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3723-maximize-sum-of-squares-of-digits/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
@@ -818,6 +821,7 @@ This repository serves as:
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/3886-sum-of-sortable-integers/) | Hard |
 ## Prefix Sum
