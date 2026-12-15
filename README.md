@@ -169,6 +169,7 @@ This repository serves as:
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -250,6 +251,7 @@ This repository serves as:
 | [1929-concatenation-of-array](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2029-stone-game-ix](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/2029-stone-game-ix/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -731,6 +733,7 @@ This repository serves as:
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/2685-count-the-number-of-complete-components/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -941,6 +944,7 @@ This repository serves as:
 | [1260-shift-2d-grid](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/1260-shift-2d-grid/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/1301-number-of-paths-with-max-score/) | Hard |
+| [1992-find-all-groups-of-farmland](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
