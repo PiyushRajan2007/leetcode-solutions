@@ -328,6 +328,7 @@ This repository serves as:
 | [3934-smallest-unique-subarray](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -869,6 +870,7 @@ This repository serves as:
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
