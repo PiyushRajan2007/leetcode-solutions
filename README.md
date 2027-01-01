@@ -940,6 +940,7 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
 | [1201-ugly-number-iii](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -1186,4 +1187,8 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/PiyushRajan2007/leetcode-solutions/tree/main/LeetCode/Easy/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
